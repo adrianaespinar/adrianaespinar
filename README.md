@@ -16,4 +16,4 @@
 
 
 🏆 Achievements
-<p> <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" height="70" alt="Pull Shark" /> <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" height="70" alt="Quickdraw" /> </p> <p align="center"> <sub>⭐ Si algún proyecto te resulta útil, ¡una estrella siempre se agradece!</sub> </p>
+<p> <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" height="70" alt="Pull Shark" /> <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" height="70" alt="Quickdraw" /> </p> <p align="center"> <sub>⭐ If you find a project useful, a star is always appreciated!</sub> </p>
