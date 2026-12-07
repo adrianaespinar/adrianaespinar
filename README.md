@@ -3,7 +3,7 @@
 <h1 align="center">Hi there 👋, my name is Adriana Espinar </h1> <p align="center"> I develop projects that combine <strong>artificial intelligence</strong>, <strong>education</strong>, and <strong>useful tools</strong> for everyday life.</p>
 
 - 🔭 I’m currently working on my probability/analysis proyect.
-- 🌱 I’m currently learning cybersecurity and im coursing Bachillerato in Spain.
+- 🌱 I’m coursing Bachillerato in Spain.
 - 📫 How to reach me: tecnobeach@yahoo.com
 - ⚡ Fun fact: I love Star Wars and movies!!
 
