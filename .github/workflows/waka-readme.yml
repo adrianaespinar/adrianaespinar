@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: athul/waka-readme@master
         with:
-        WAKATIME_API_KEY: ${{ secrets.WAKATIME }}
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME }}
           SHOW_TITLE: true
           SHOW_TOTAL: true
           TIME_RANGE: last_7_days
