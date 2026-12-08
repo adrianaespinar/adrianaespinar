@@ -19,6 +19,29 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
 </p>
 
+## 🛡️ Terminal & cybersecurity
+ 
+I'm focusing my path on **cybersecurity**. This is what I already work with:
+ 
+| Area | What I know |
+|---|---|
+| 🐧 **Linux** | Working with the system from the command line. |
+| 💻 **Terminal / zsh** | Using the shell day to day to move around, manage files and run tools. |
+| 🔍 **Nmap** | Network scanning and service discovery. |
+| 🌐 **Network infrastructure** | How networks are built and how their pieces communicate. |
+ 
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Zsh-F15A24?style=for-the-badge&logo=zsh&logoColor=white" alt="Zsh" />
+  <img src="https://img.shields.io/badge/Nmap-004B91?style=for-the-badge" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Network_Infrastructure-1BA0D7?style=for-the-badge" alt="Network Infrastructure" />
+</p>
+ 
+> [!NOTE]
+> I practice only in my own labs and authorized environments.
+ 
+---
+
 ## 🚀 Projects
  
 | Project | What it does |
