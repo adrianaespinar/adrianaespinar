@@ -90,6 +90,7 @@ No activity tracked
 
 ---
 <!--AI_HUMAN:START-->
+![AI vs Human by Day](assets/ai-vs-human.svg)
 <!--AI_HUMAN:END-->
 
 ## 🏆 Achievements
