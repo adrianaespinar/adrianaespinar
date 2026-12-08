@@ -71,14 +71,7 @@ I'm focusing my path on **cybersecurity**. This is what I already work with:
 ### By code in my repositories (public and private)
 
 <!--LANGS:START-->
-```text
-TypeScript        █████████░░░░░░░░░░░░░░░░   34.3 %
-HTML              ████████░░░░░░░░░░░░░░░░░   31.4 %
-Jupyter Notebook  ███░░░░░░░░░░░░░░░░░░░░░░   13.9 %
-Python            ███░░░░░░░░░░░░░░░░░░░░░░   10.1 %
-JavaScript        ██░░░░░░░░░░░░░░░░░░░░░░░    9.1 %
-CSS               █░░░░░░░░░░░░░░░░░░░░░░░░    1.2 %
-```
+![Lenguajes](assets/languages.svg)
 <!--LANGS:END-->
 
 ### By coding time this week (includes private projects)
