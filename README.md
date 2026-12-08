@@ -54,7 +54,33 @@ I'm focusing my path on **cybersecurity**. This is what I already work with:
 | [**BachillerAI-Suite**](https://github.com/adrianaespinar/BachillerAI-Suite) | All-in-one web study app for Bachillerato students. |
 | [**math-utility-suite**](https://github.com/adrianaespinar/math-utility-suite) | Collection of mathematical utilities written in Python. |
 | 🔒 **Probability Proyect Analysis** | Probability and data analysis project built with Jupyter Notebooks. Currently private, coming soon. |
-
+ 
+## 📊 My languages
+ 
+### By code in my public repositories
+ 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adrianaespinar&layout=default&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages" />
+</p>
+ 
+### By coding time this week (includes private projects)
+ 
+<!--START_SECTION:waka-->
+```text
+No data yet: this will fill in automatically after the workflow runs for the first time.
+```
+<!--END_SECTION:waka-->
+ 
+---
+ 
+## 📈 GitHub stats
+ 
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=adrianaespinar&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+</p>
+ 
+---
+ 
 🏆 Achievements
 <p> <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" height="70" alt="Pull Shark" /> <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" height="70" alt="Quickdraw" /> </p> <p align="center"> 
   <sub>⭐ If you find a project useful, a star is always appreciated!<br>May the Force be with you. 🌌</sub>
