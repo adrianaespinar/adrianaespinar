@@ -35,7 +35,7 @@ jobs:
       - name: Calcular lenguajes y actualizar README
         run: python scripts/update_languages.py
         env:
-          GH_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GH_TOKEN: ${{ secrets.PROFILETOKEN }}
           GH_USER: ${{ github.repository_owner }}
           EXCLUDE_LANGS: "Markdown"
           TOP_N: "8"
