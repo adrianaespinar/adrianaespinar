@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+"""Genera un gráfico SVG 'AI vs Human by Day' a partir de la API de WakaTime
+y actualiza el bloque correspondiente en el README.md.
+"""
 
 import base64
 import datetime
@@ -133,7 +136,6 @@ def render_svg(entries) -> str:
         f'  <line x1="{left}" y1="{bottom}" x2="{right}" y2="{bottom}" class="axis" />',
     ]
 
-    # 6 pasos hacia arriba y 6 hacia abajo (como 0, 0.2, 0.4, 0.6, 0.8, 1, 1.2)
     steps = 6
     for s in range(-steps, steps + 1):
         val = (s / steps) * limit
@@ -156,7 +158,6 @@ def render_svg(entries) -> str:
 
         bx = cx - bar_w / 2
 
-        # Barras positivas (hacia arriba desde mid_y): Human Additions + AI Additions
         h_add_h = (e["human_add"] / limit) * half_h
         ai_add_h = (e["ai_add"] / limit) * half_h
         if h_add_h > 0:
@@ -168,7 +169,6 @@ def render_svg(entries) -> str:
                 f'  <rect x="{bx:.1f}" y="{mid_y - h_add_h - ai_add_h:.1f}" width="{bar_w:.1f}" height="{ai_add_h:.1f}" fill="#86efac" />'
             )
 
-        # Barras negativas (hacia abajo desde mid_y): Human Deletions + AI Deletions
         h_del_h = (e["human_del"] / limit) * half_h
         ai_del_h = (e["ai_del"] / limit) * half_h
         if h_del_h > 0:
@@ -180,7 +180,6 @@ def render_svg(entries) -> str:
                 f'  <rect x="{bx:.1f}" y="{mid_y + h_del_h:.1f}" width="{bar_w:.1f}" height="{ai_del_h:.1f}" fill="#fca5a5" />'
             )
 
-    # Leyenda inferior centrada
     legend_items = [
         ("#16a34a", "Human Additions"),
         ("#dc2626", "Human Deletions"),
@@ -194,10 +193,8 @@ def render_svg(entries) -> str:
         lines.append(f'  <text x="{lx + 18}" y="{ly + 11}" class="legend-text">{text}</text>')
         lx += 18 + len(text) * 7.2 + 16
 
-    lines.append("</svg>
-")
-    return "
-".join(lines)
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
 
 
 def write_if_changed(path: str, content: str) -> bool:
