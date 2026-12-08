@@ -12,7 +12,13 @@
 🛠️ Languages and tools I frequently use:
 <p> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> </p>
 
+🚀 Projects
 
+Technic-AI	AI tool that helps improve technical drawing and spatial reasoning.
+Ataraxia	A self-reflection project to remind you of your personal achievements.
+BachillerAI-Suite	All-in-one web study app for Bachillerato students.
+Math-utility-suite	Collection of mathematical utilities written in Python.
+🔒 Pau Analysis	Probability and data analysis project built with Jupyter Notebooks. Currently private, coming soon.
 
 
 🏆 Achievements
