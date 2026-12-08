@@ -1,0 +1,53 @@
+name: Actualizar lenguajes
+
+on:
+  # Cada 3 horas, por si algún aviso no llega
+  schedule:
+    - cron: "0 */3 * * *"
+  # Botón manual en la pestaña Actions
+  workflow_dispatch:
+  # Aviso desde otros repositorios cuando haces push (ver notify-profile.yml)
+  repository_dispatch:
+    types: [update-languages]
+  # Cuando cambias el script o este workflow
+  push:
+    paths:
+      - "scripts/update_languages.py"
+      - ".github/workflows/update-languages.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-languages
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Calcular lenguajes y actualizar README
+        run: python scripts/update_languages.py
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+          EXCLUDE_LANGS: "Markdown"
+          TOP_N: "8"
+
+      - name: Commit si hay cambios
+        run: |
+          if git diff --quiet; then
+            echo "Sin cambios"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: actualizar barras de lenguajes"
+          git push
