@@ -72,11 +72,11 @@ I'm focusing my path on **cybersecurity**. This is what I already work with:
 
 <!--LANGS:START-->
 ```text
-TypeScript        █████████░░░░░░░░░░░░░░░░   34.7 %
-HTML              ████████░░░░░░░░░░░░░░░░░   31.8 %
-Jupyter Notebook  ████░░░░░░░░░░░░░░░░░░░░░   14.0 %
-Python            ███░░░░░░░░░░░░░░░░░░░░░░   10.3 %
-JavaScript        ██░░░░░░░░░░░░░░░░░░░░░░░    8.0 %
+TypeScript        █████████░░░░░░░░░░░░░░░░   34.3 %
+HTML              ████████░░░░░░░░░░░░░░░░░   31.4 %
+Jupyter Notebook  ███░░░░░░░░░░░░░░░░░░░░░░   13.9 %
+Python            ███░░░░░░░░░░░░░░░░░░░░░░   10.1 %
+JavaScript        ██░░░░░░░░░░░░░░░░░░░░░░░    9.1 %
 CSS               █░░░░░░░░░░░░░░░░░░░░░░░░    1.2 %
 ```
 <!--LANGS:END-->
