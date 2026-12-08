@@ -1,14 +1,6 @@
 #!/usr/bin/env python3
 """Genera un gráfico SVG de barras rectangulares con los lenguajes de todos los
 repositorios (públicos y privados) del usuario y actualiza el README.
-
-Variables de entorno:
-  GH_TOKEN       Token personal con permiso `repo` (necesario para ver los privados).
-  GH_USER        Usuario de GitHub (por defecto, el dueño del token).
-  EXCLUDE_LANGS  Lenguajes a ignorar, separados por comas (por defecto: Markdown).
-  TOP_N          Número máximo de lenguajes a mostrar (por defecto: 8).
-  README_PATH    Ruta del README (por defecto: README.md).
-  SVG_PATH       Ruta de salida del SVG (por defecto: assets/languages.svg).
 """
 
 import html
@@ -19,7 +11,7 @@ import sys
 import urllib.request
 from collections import Counter
 
-API = "[https://api.github.com](https://api.github.com)"
+API = "https://api.github.com"
 START = "<!--LANGS:START-->"
 END = "<!--LANGS:END-->"
 
@@ -96,24 +88,4 @@ def collect_bytes(repos, exclude):
 
 def render_svg(totals: Counter, top_n: int) -> str:
     total = sum(totals.values())
-    rows = totals.most_common(top_n) if total > 0 else []
-
-    width = 620
-    label_x = 10
-    bar_x = 165
-    bar_max_w = 365
-    pct_x = 545
-    row_h = 30
-    bar_h = 14
-    top_pad = 14
-    height = max(50, top_pad * 2 + len(rows) * row_h)
-
-    svg_lines = [
-        f'<svg xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Lenguajes más usados">',
-        "  <style>",
-        "    .label { font: 600 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1f2328; }",
-        "    .pct { font: 400 13px ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace; fill: #656d76; }",
-        "    .track { fill: #eaeef2; }",
-        "    @media (prefers-color-scheme: dark) {",
-        "      .label { fill: #e6edf3; }",
-        "      .pct { fill: #
+    rows = totals.most_common
