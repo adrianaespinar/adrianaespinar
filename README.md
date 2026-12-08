@@ -27,7 +27,7 @@
 | [**Ataraxia**](https://github.com/adrianaespinar/Ataraxia) | A self-reflection project to remind you of your personal achievements. |
 | [**BachillerAI-Suite**](https://github.com/adrianaespinar/BachillerAI-Suite) | All-in-one web study app for Bachillerato students. |
 | [**math-utility-suite**](https://github.com/adrianaespinar/math-utility-suite) | Collection of mathematical utilities written in Python. |
-| 🔒 **PROJECT-NAME** | Probability and data analysis project built with Jupyter Notebooks. Currently private, coming soon. |
+| 🔒 **Probability Proyect Analysis** | Probability and data analysis project built with Jupyter Notebooks. Currently private, coming soon. |
 
 🏆 Achievements
 <p> <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" height="70" alt="Pull Shark" /> <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" height="70" alt="Quickdraw" /> </p> <p align="center"> <sub>⭐ If you find a project useful, a star is always appreciated!</sub> </p>
