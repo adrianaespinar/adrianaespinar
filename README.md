@@ -77,9 +77,15 @@ I'm focusing my path on **cybersecurity**. This is what I already work with:
 ### By coding time this week (includes private projects)
  
 <!--START_SECTION:waka-->
-```text
-No data yet: this will fill in automatically after the workflow runs for the first time.
+
+```txt
+From: 30 November 2026 - To: 07 December 2026
+
+Total Time: 0 secs
+
+No activity tracked
 ```
+
 <!--END_SECTION:waka-->
  
 ---
