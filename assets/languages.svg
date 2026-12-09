@@ -11,26 +11,26 @@
   </style>
   <text x="10" y="33" class="label">TypeScript</text>
   <rect x="165" y="22" width="365" height="14" class="track" />
-  <rect x="165" y="22" width="125.3" height="14" fill="#3178c6" />
-  <text x="545" y="33" class="pct"> 34.3 %</text>
+  <rect x="165" y="22" width="126.9" height="14" fill="#3178c6" />
+  <text x="545" y="33" class="pct"> 34.8 %</text>
   <text x="10" y="63" class="label">HTML</text>
   <rect x="165" y="52" width="365" height="14" class="track" />
-  <rect x="165" y="52" width="114.7" height="14" fill="#e34c26" />
-  <text x="545" y="63" class="pct"> 31.4 %</text>
+  <rect x="165" y="52" width="116.1" height="14" fill="#e34c26" />
+  <text x="545" y="63" class="pct"> 31.8 %</text>
   <text x="10" y="93" class="label">Jupyter Notebook</text>
   <rect x="165" y="82" width="365" height="14" class="track" />
-  <rect x="165" y="82" width="50.6" height="14" fill="#DA5B0B" />
-  <text x="545" y="93" class="pct"> 13.9 %</text>
+  <rect x="165" y="82" width="51.2" height="14" fill="#DA5B0B" />
+  <text x="545" y="93" class="pct"> 14.0 %</text>
   <text x="10" y="123" class="label">Python</text>
   <rect x="165" y="112" width="365" height="14" class="track" />
-  <rect x="165" y="112" width="36.9" height="14" fill="#3572A5" />
-  <text x="545" y="123" class="pct"> 10.1 %</text>
+  <rect x="165" y="112" width="37.4" height="14" fill="#3572A5" />
+  <text x="545" y="123" class="pct"> 10.2 %</text>
   <text x="10" y="153" class="label">JavaScript</text>
   <rect x="165" y="142" width="365" height="14" class="track" />
-  <rect x="165" y="142" width="33.3" height="14" fill="#f1e05a" />
-  <text x="545" y="153" class="pct">  9.1 %</text>
+  <rect x="165" y="142" width="29.2" height="14" fill="#f1e05a" />
+  <text x="545" y="153" class="pct">  8.0 %</text>
   <text x="10" y="183" class="label">CSS</text>
   <rect x="165" y="172" width="365" height="14" class="track" />
-  <rect x="165" y="172" width="4.2" height="14" fill="#663399" />
+  <rect x="165" y="172" width="4.3" height="14" fill="#663399" />
   <text x="545" y="183" class="pct">  1.2 %</text>
 </svg>
