@@ -90,7 +90,7 @@ No activity tracked
 
 ---
 <!--AI_HUMAN:START-->
-![How much I use AI vs. human code in my projects](assets/ai-vs-human.svg)
+![AI vs Human by Day](assets/ai-vs-human.svg)
 <!--AI_HUMAN:END-->
 
 ## 🏆 Achievements
