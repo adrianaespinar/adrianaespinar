@@ -79,11 +79,15 @@ I'm focusing my path on **cybersecurity**. This is what I already work with:
 <!--START_SECTION:waka-->
 
 ```txt
-From: 30 November 2026 - To: 07 December 2026
+From: 01 December 2026 - To: 08 December 2026
 
-Total Time: 0 secs
+Total Time: 28 mins
 
-No activity tracked
+JavaScript   15 mins               █████████████▓░░░░░░░░░░░   55.23 %
+CSV          5 mins                █████▒░░░░░░░░░░░░░░░░░░░   21.02 %
+Text         5 mins                █████░░░░░░░░░░░░░░░░░░░░   19.64 %
+Markdown     1 min                 █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 %
+Git Config   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 %
 ```
 
 <!--END_SECTION:waka-->
