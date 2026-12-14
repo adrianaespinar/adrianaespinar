@@ -79,7 +79,7 @@ I'm focusing my path on **cybersecurity**. This is what I already work with:
 <!--START_SECTION:waka-->
 
 ```txt
-From: 05 December 2026 - To: 12 December 2026
+From: 06 December 2026 - To: 13 December 2026
 
 Total Time: 28 mins
 
